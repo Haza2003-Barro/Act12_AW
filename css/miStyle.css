@@ -1,0 +1,17 @@
+body {
+  background: linear-gradient(to right, rgb(171, 156, 57), #cb4827);
+  color: white;
+
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.btn {
+  min-width: 120px;
+}
+
+img{
+  width: 150px;
+}
